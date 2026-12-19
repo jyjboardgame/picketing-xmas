@@ -1,0 +1,1792 @@
+[
+ {
+  "id": 1,
+  "name": "눈꽃마켓 버스킹",
+  "category": "무료/초저가",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "스탠딩1",
+    "price": 0,
+    "satisfaction": 6
+   },
+   {
+    "id": "스탠딩2",
+    "price": 0,
+    "satisfaction": 5
+   },
+   {
+    "id": "스탠딩3",
+    "price": 0,
+    "satisfaction": 4
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "name": "산타의 깜짝 캐럴",
+  "category": "무료/초저가",
+  "excludeFor7to8": true,
+  "seats": [
+   {
+    "id": "스탠딩1",
+    "price": 0,
+    "satisfaction": 7
+   },
+   {
+    "id": "스탠딩2",
+    "price": 0,
+    "satisfaction": 5
+   },
+   {
+    "id": "스탠딩3",
+    "price": 0,
+    "satisfaction": 3
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "메리 데뷔 쇼케이스",
+  "category": "무료/초저가",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 2,
+    "satisfaction": 8
+   },
+   {
+    "id": "R1",
+    "price": 1,
+    "satisfaction": 6
+   },
+   {
+    "id": "S1",
+    "price": 0,
+    "satisfaction": 4
+   },
+   {
+    "id": "스탠딩",
+    "price": 0,
+    "satisfaction": 3
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "name": "캠퍼스 크리스마스",
+  "category": "무료/초저가",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 4,
+    "satisfaction": 9
+   },
+   {
+    "id": "R1",
+    "price": 2,
+    "satisfaction": 7
+   },
+   {
+    "id": "스탠딩1",
+    "price": 0,
+    "satisfaction": 5
+   },
+   {
+    "id": "스탠딩2",
+    "price": 0,
+    "satisfaction": 4
+   },
+   {
+    "id": "스탠딩3",
+    "price": 0,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "name": "루돌프 미니라이브",
+  "category": "무료/초저가",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 3,
+    "satisfaction": 8
+   },
+   {
+    "id": "R1",
+    "price": 2,
+    "satisfaction": 6
+   },
+   {
+    "id": "R2",
+    "price": 1,
+    "satisfaction": 5
+   },
+   {
+    "id": "스탠딩",
+    "price": 0,
+    "satisfaction": 3
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "name": "산타와 첫 팬미팅",
+  "category": "초소형 팬미팅",
+  "excludeFor7to8": true,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 7,
+    "satisfaction": 13
+   },
+   {
+    "id": "VIP2",
+    "price": 5,
+    "satisfaction": 11
+   },
+   {
+    "id": "R1",
+    "price": 3,
+    "satisfaction": 8
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "name": "선물 같은 팬미팅",
+  "category": "초소형 팬미팅",
+  "excludeFor7to8": true,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 8,
+    "satisfaction": 14
+   },
+   {
+    "id": "VIP2",
+    "price": 6,
+    "satisfaction": 12
+   },
+   {
+    "id": "R1",
+    "price": 4,
+    "satisfaction": 9
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "name": "눈꽃 컴백 파티",
+  "category": "초소형 팬미팅",
+  "excludeFor7to8": true,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 9,
+    "satisfaction": 14
+   },
+   {
+    "id": "VIP2",
+    "price": 7,
+    "satisfaction": 12
+   },
+   {
+    "id": "R1",
+    "price": 5,
+    "satisfaction": 10
+   },
+   {
+    "id": "R2",
+    "price": 3,
+    "satisfaction": 7
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "name": "크리스마스 팬클럽",
+  "category": "초소형 팬미팅",
+  "excludeFor7to8": true,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 10,
+    "satisfaction": 15
+   },
+   {
+    "id": "VIP2",
+    "price": 8,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 5,
+    "satisfaction": 9
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "name": "시크릿 산타 콘서트",
+  "category": "초소형 팬미팅",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 11,
+    "satisfaction": 16
+   },
+   {
+    "id": "VIP2",
+    "price": 8,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 6,
+    "satisfaction": 10
+   },
+   {
+    "id": "R2",
+    "price": 4,
+    "satisfaction": 8
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "name": "캐럴 어쿠스틱 나잇",
+  "category": "소극장",
+  "excludeFor7to8": true,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 10,
+    "satisfaction": 14
+   },
+   {
+    "id": "VIP2",
+    "price": 8,
+    "satisfaction": 12
+   },
+   {
+    "id": "R1",
+    "price": 6,
+    "satisfaction": 9
+   },
+   {
+    "id": "R2",
+    "price": 4,
+    "satisfaction": 7
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "name": "눈 내리는 앙코르",
+  "category": "소극장",
+  "excludeFor7to8": true,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 11,
+    "satisfaction": 15
+   },
+   {
+    "id": "VIP2",
+    "price": 9,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 7,
+    "satisfaction": 10
+   },
+   {
+    "id": "S1",
+    "price": 4,
+    "satisfaction": 7
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "name": "따뜻한 겨울 팬콘",
+  "category": "소극장",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 12,
+    "satisfaction": 15
+   },
+   {
+    "id": "VIP2",
+    "price": 10,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 8,
+    "satisfaction": 11
+   },
+   {
+    "id": "R2",
+    "price": 6,
+    "satisfaction": 9
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "name": "벽난로 언플러그드",
+  "category": "소극장",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 9,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 7,
+    "satisfaction": 11
+   },
+   {
+    "id": "R2",
+    "price": 5,
+    "satisfaction": 8
+   },
+   {
+    "id": "S1",
+    "price": 3,
+    "satisfaction": 6
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "name": "올해의 마지막 노래",
+  "category": "소극장",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 13,
+    "satisfaction": 16
+   },
+   {
+    "id": "VIP2",
+    "price": 10,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 7,
+    "satisfaction": 10
+   },
+   {
+    "id": "S1",
+    "price": 5,
+    "satisfaction": 8
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "name": "산타의 올나잇 파티",
+  "category": "스탠딩/클럽",
+  "excludeFor7to8": true,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 11,
+    "satisfaction": 12
+   },
+   {
+    "id": "스탠딩1",
+    "price": 7,
+    "satisfaction": 8
+   },
+   {
+    "id": "스탠딩2",
+    "price": 5,
+    "satisfaction": 6
+   },
+   {
+    "id": "스탠딩3",
+    "price": 3,
+    "satisfaction": 4
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "name": "징글벨 스탠딩 나잇",
+  "category": "스탠딩/클럽",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "스탠딩1",
+    "price": 10,
+    "satisfaction": 9
+   },
+   {
+    "id": "스탠딩2",
+    "price": 8,
+    "satisfaction": 7
+   },
+   {
+    "id": "스탠딩3",
+    "price": 6,
+    "satisfaction": 5
+   },
+   {
+    "id": "스탠딩4",
+    "price": 4,
+    "satisfaction": 3
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "name": "산타걸 쇼케이스",
+  "category": "스탠딩/클럽",
+  "excludeFor7to8": true,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 12,
+    "satisfaction": 12
+   },
+   {
+    "id": "VIP2",
+    "price": 10,
+    "satisfaction": 10
+   },
+   {
+    "id": "스탠딩1",
+    "price": 6,
+    "satisfaction": 6
+   },
+   {
+    "id": "스탠딩2",
+    "price": 4,
+    "satisfaction": 4
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "name": "루돌프 록 페스티벌",
+  "category": "스탠딩/클럽",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 13,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 10,
+    "satisfaction": 10
+   },
+   {
+    "id": "스탠딩1",
+    "price": 7,
+    "satisfaction": 6
+   },
+   {
+    "id": "스탠딩2",
+    "price": 5,
+    "satisfaction": 4
+   },
+   {
+    "id": "스탠딩3",
+    "price": 3,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "name": "크리스마스 DJ 파티",
+  "category": "스탠딩/클럽",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 12,
+    "satisfaction": 11
+   },
+   {
+    "id": "스탠딩1",
+    "price": 9,
+    "satisfaction": 8
+   },
+   {
+    "id": "스탠딩2",
+    "price": 7,
+    "satisfaction": 6
+   },
+   {
+    "id": "스탠딩3",
+    "price": 5,
+    "satisfaction": 4
+   },
+   {
+    "id": "스탠딩4",
+    "price": 3,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "name": "첫눈의 약속 팬콘",
+  "category": "일반 팬콘",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 14,
+    "satisfaction": 14
+   },
+   {
+    "id": "VIP2",
+    "price": 12,
+    "satisfaction": 12
+   },
+   {
+    "id": "R1",
+    "price": 10,
+    "satisfaction": 10
+   },
+   {
+    "id": "R2",
+    "price": 8,
+    "satisfaction": 8
+   },
+   {
+    "id": "S1",
+    "price": 5,
+    "satisfaction": 5
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "name": "메리메리 선물 팬콘",
+  "category": "일반 팬콘",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 15,
+    "satisfaction": 15
+   },
+   {
+    "id": "VIP2",
+    "price": 13,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 10,
+    "satisfaction": 10
+   },
+   {
+    "id": "R2",
+    "price": 7,
+    "satisfaction": 8
+   },
+   {
+    "id": "S1",
+    "price": 4,
+    "satisfaction": 5
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "name": "크리스마스 별빛 팬콘",
+  "category": "일반 팬콘",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 16,
+    "satisfaction": 15
+   },
+   {
+    "id": "VIP2",
+    "price": 13,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 10,
+    "satisfaction": 11
+   },
+   {
+    "id": "R2",
+    "price": 8,
+    "satisfaction": 8
+   },
+   {
+    "id": "S1",
+    "price": 5,
+    "satisfaction": 5
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "name": "화이트 윈터 팬콘",
+  "category": "일반 팬콘",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 15,
+    "satisfaction": 16
+   },
+   {
+    "id": "VIP2",
+    "price": 12,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 9,
+    "satisfaction": 10
+   },
+   {
+    "id": "R2",
+    "price": 7,
+    "satisfaction": 8
+   },
+   {
+    "id": "S1",
+    "price": 4,
+    "satisfaction": 5
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "name": "산타의 컴백 선물",
+  "category": "일반 팬콘",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 17,
+    "satisfaction": 16
+   },
+   {
+    "id": "VIP2",
+    "price": 14,
+    "satisfaction": 14
+   },
+   {
+    "id": "R1",
+    "price": 11,
+    "satisfaction": 11
+   },
+   {
+    "id": "R2",
+    "price": 8,
+    "satisfaction": 8
+   },
+   {
+    "id": "S1",
+    "price": 5,
+    "satisfaction": 5
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "name": "산타 익스프레스",
+  "category": "아레나",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 18,
+    "satisfaction": 16
+   },
+   {
+    "id": "VIP2",
+    "price": 16,
+    "satisfaction": 14
+   },
+   {
+    "id": "R1",
+    "price": 13,
+    "satisfaction": 12
+   },
+   {
+    "id": "R2",
+    "price": 11,
+    "satisfaction": 10
+   },
+   {
+    "id": "S1",
+    "price": 8,
+    "satisfaction": 7
+   },
+   {
+    "id": "S2",
+    "price": 5,
+    "satisfaction": 4
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "name": "루돌프 아레나 앙코르",
+  "category": "아레나",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 19,
+    "satisfaction": 17
+   },
+   {
+    "id": "VIP2",
+    "price": 17,
+    "satisfaction": 15
+   },
+   {
+    "id": "R1",
+    "price": 14,
+    "satisfaction": 12
+   },
+   {
+    "id": "R2",
+    "price": 11,
+    "satisfaction": 10
+   },
+   {
+    "id": "S1",
+    "price": 8,
+    "satisfaction": 7
+   },
+   {
+    "id": "S2",
+    "price": 5,
+    "satisfaction": 4
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "name": "눈꽃투어 파이널",
+  "category": "아레나",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 20,
+    "satisfaction": 17
+   },
+   {
+    "id": "VIP2",
+    "price": 17,
+    "satisfaction": 15
+   },
+   {
+    "id": "R1",
+    "price": 14,
+    "satisfaction": 13
+   },
+   {
+    "id": "R2",
+    "price": 11,
+    "satisfaction": 10
+   },
+   {
+    "id": "S1",
+    "price": 8,
+    "satisfaction": 7
+   },
+   {
+    "id": "S2",
+    "price": 5,
+    "satisfaction": 4
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "name": "홀리데이 아레나",
+  "category": "아레나",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 18,
+    "satisfaction": 16
+   },
+   {
+    "id": "VIP2",
+    "price": 15,
+    "satisfaction": 14
+   },
+   {
+    "id": "R1",
+    "price": 12,
+    "satisfaction": 12
+   },
+   {
+    "id": "R2",
+    "price": 10,
+    "satisfaction": 9
+   },
+   {
+    "id": "S1",
+    "price": 7,
+    "satisfaction": 6
+   },
+   {
+    "id": "S2",
+    "price": 4,
+    "satisfaction": 3
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "name": "열 번째 크리스마스",
+  "category": "아레나",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 21,
+    "satisfaction": 18
+   },
+   {
+    "id": "VIP2",
+    "price": 18,
+    "satisfaction": 16
+   },
+   {
+    "id": "R1",
+    "price": 15,
+    "satisfaction": 13
+   },
+   {
+    "id": "R2",
+    "price": 12,
+    "satisfaction": 10
+   },
+   {
+    "id": "S1",
+    "price": 9,
+    "satisfaction": 7
+   },
+   {
+    "id": "S2",
+    "price": 6,
+    "satisfaction": 4
+   },
+   {
+    "id": "A1",
+    "price": 4,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "name": "스노우 돔 라이브",
+  "category": "대형 돔",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 22,
+    "satisfaction": 17
+   },
+   {
+    "id": "VIP2",
+    "price": 20,
+    "satisfaction": 15
+   },
+   {
+    "id": "R1",
+    "price": 17,
+    "satisfaction": 13
+   },
+   {
+    "id": "R2",
+    "price": 15,
+    "satisfaction": 11
+   },
+   {
+    "id": "S1",
+    "price": 12,
+    "satisfaction": 9
+   },
+   {
+    "id": "S2",
+    "price": 10,
+    "satisfaction": 7
+   },
+   {
+    "id": "A1",
+    "price": 7,
+    "satisfaction": 4
+   },
+   {
+    "id": "A2",
+    "price": 5,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "name": "크리스마스 돔 앙코르",
+  "category": "대형 돔",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 23,
+    "satisfaction": 18
+   },
+   {
+    "id": "VIP2",
+    "price": 20,
+    "satisfaction": 16
+   },
+   {
+    "id": "R1",
+    "price": 18,
+    "satisfaction": 13
+   },
+   {
+    "id": "R2",
+    "price": 15,
+    "satisfaction": 11
+   },
+   {
+    "id": "S1",
+    "price": 12,
+    "satisfaction": 9
+   },
+   {
+    "id": "S2",
+    "price": 9,
+    "satisfaction": 6
+   },
+   {
+    "id": "A1",
+    "price": 7,
+    "satisfaction": 4
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "name": "별빛 선물 돔 팬콘",
+  "category": "대형 돔",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 21,
+    "satisfaction": 17
+   },
+   {
+    "id": "VIP2",
+    "price": 19,
+    "satisfaction": 15
+   },
+   {
+    "id": "R1",
+    "price": 16,
+    "satisfaction": 13
+   },
+   {
+    "id": "R2",
+    "price": 14,
+    "satisfaction": 11
+   },
+   {
+    "id": "S1",
+    "price": 11,
+    "satisfaction": 8
+   },
+   {
+    "id": "S2",
+    "price": 9,
+    "satisfaction": 6
+   },
+   {
+    "id": "A1",
+    "price": 6,
+    "satisfaction": 3
+   },
+   {
+    "id": "A2",
+    "price": 4,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "name": "산타의 돔 파티",
+  "category": "대형 돔",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 24,
+    "satisfaction": 18
+   },
+   {
+    "id": "VIP2",
+    "price": 21,
+    "satisfaction": 16
+   },
+   {
+    "id": "R1",
+    "price": 18,
+    "satisfaction": 14
+   },
+   {
+    "id": "R2",
+    "price": 15,
+    "satisfaction": 11
+   },
+   {
+    "id": "S1",
+    "price": 12,
+    "satisfaction": 9
+   },
+   {
+    "id": "S2",
+    "price": 9,
+    "satisfaction": 6
+   },
+   {
+    "id": "A1",
+    "price": 6,
+    "satisfaction": 3
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "name": "윈터 월드투어",
+  "category": "대형 돔",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 25,
+    "satisfaction": 19
+   },
+   {
+    "id": "VIP2",
+    "price": 22,
+    "satisfaction": 16
+   },
+   {
+    "id": "R1",
+    "price": 19,
+    "satisfaction": 14
+   },
+   {
+    "id": "R2",
+    "price": 16,
+    "satisfaction": 12
+   },
+   {
+    "id": "S1",
+    "price": 13,
+    "satisfaction": 9
+   },
+   {
+    "id": "S2",
+    "price": 10,
+    "satisfaction": 7
+   },
+   {
+    "id": "A1",
+    "price": 7,
+    "satisfaction": 4
+   },
+   {
+    "id": "A2",
+    "price": 5,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "name": "월드스타 크리스마스",
+  "category": "월드스타 스타디움",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 28,
+    "satisfaction": 18
+   },
+   {
+    "id": "VIP2",
+    "price": 25,
+    "satisfaction": 16
+   },
+   {
+    "id": "R1",
+    "price": 22,
+    "satisfaction": 14
+   },
+   {
+    "id": "R2",
+    "price": 19,
+    "satisfaction": 12
+   },
+   {
+    "id": "S1",
+    "price": 16,
+    "satisfaction": 10
+   },
+   {
+    "id": "S2",
+    "price": 14,
+    "satisfaction": 8
+   },
+   {
+    "id": "A1",
+    "price": 12,
+    "satisfaction": 6
+   },
+   {
+    "id": "A2",
+    "price": 10,
+    "satisfaction": 4
+   },
+   {
+    "id": "스탠딩",
+    "price": 8,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "name": "산타 월드투어",
+  "category": "월드스타 스타디움",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 26,
+    "satisfaction": 18
+   },
+   {
+    "id": "VIP2",
+    "price": 23,
+    "satisfaction": 16
+   },
+   {
+    "id": "R1",
+    "price": 20,
+    "satisfaction": 14
+   },
+   {
+    "id": "R2",
+    "price": 18,
+    "satisfaction": 12
+   },
+   {
+    "id": "S1",
+    "price": 15,
+    "satisfaction": 10
+   },
+   {
+    "id": "S2",
+    "price": 12,
+    "satisfaction": 8
+   },
+   {
+    "id": "A1",
+    "price": 10,
+    "satisfaction": 6
+   },
+   {
+    "id": "A2",
+    "price": 8,
+    "satisfaction": 4
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "name": "루돌프 스타디움",
+  "category": "월드스타 스타디움",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 30,
+    "satisfaction": 19
+   },
+   {
+    "id": "VIP2",
+    "price": 26,
+    "satisfaction": 17
+   },
+   {
+    "id": "R1",
+    "price": 23,
+    "satisfaction": 15
+   },
+   {
+    "id": "R2",
+    "price": 20,
+    "satisfaction": 13
+   },
+   {
+    "id": "S1",
+    "price": 17,
+    "satisfaction": 10
+   },
+   {
+    "id": "S2",
+    "price": 14,
+    "satisfaction": 8
+   },
+   {
+    "id": "A1",
+    "price": 11,
+    "satisfaction": 6
+   },
+   {
+    "id": "A2",
+    "price": 9,
+    "satisfaction": 4
+   },
+   {
+    "id": "스탠딩",
+    "price": 7,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "name": "크리스마스 팬 페스타",
+  "category": "월드스타 스타디움",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 25,
+    "satisfaction": 17
+   },
+   {
+    "id": "VIP2",
+    "price": 22,
+    "satisfaction": 15
+   },
+   {
+    "id": "R1",
+    "price": 19,
+    "satisfaction": 13
+   },
+   {
+    "id": "R2",
+    "price": 16,
+    "satisfaction": 11
+   },
+   {
+    "id": "S1",
+    "price": 14,
+    "satisfaction": 9
+   },
+   {
+    "id": "S2",
+    "price": 11,
+    "satisfaction": 7
+   },
+   {
+    "id": "A1",
+    "price": 9,
+    "satisfaction": 5
+   },
+   {
+    "id": "A2",
+    "price": 7,
+    "satisfaction": 3
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "name": "메가 산타 라이브",
+  "category": "월드스타 스타디움",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 29,
+    "satisfaction": 19
+   },
+   {
+    "id": "VIP2",
+    "price": 25,
+    "satisfaction": 17
+   },
+   {
+    "id": "R1",
+    "price": 21,
+    "satisfaction": 15
+   },
+   {
+    "id": "R2",
+    "price": 18,
+    "satisfaction": 12
+   },
+   {
+    "id": "S1",
+    "price": 15,
+    "satisfaction": 10
+   },
+   {
+    "id": "S2",
+    "price": 12,
+    "satisfaction": 8
+   },
+   {
+    "id": "A1",
+    "price": 10,
+    "satisfaction": 6
+   },
+   {
+    "id": "A2",
+    "price": 8,
+    "satisfaction": 4
+   },
+   {
+    "id": "스탠딩",
+    "price": 6,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "name": "기적의 크리스마스",
+  "category": "프리미엄 공연",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 22,
+    "satisfaction": 20
+   },
+   {
+    "id": "VIP2",
+    "price": 18,
+    "satisfaction": 17
+   },
+   {
+    "id": "R1",
+    "price": 14,
+    "satisfaction": 14
+   },
+   {
+    "id": "R2",
+    "price": 10,
+    "satisfaction": 11
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "name": "열다섯 번째 겨울",
+  "category": "프리미엄 공연",
+  "excludeFor7to8": true,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 24,
+    "satisfaction": 21
+   },
+   {
+    "id": "VIP2",
+    "price": 20,
+    "satisfaction": 18
+   },
+   {
+    "id": "R1",
+    "price": 16,
+    "satisfaction": 15
+   },
+   {
+    "id": "R2",
+    "price": 12,
+    "satisfaction": 12
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "name": "다시 만난 크리스마스",
+  "category": "프리미엄 공연",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 23,
+    "satisfaction": 20
+   },
+   {
+    "id": "VIP2",
+    "price": 19,
+    "satisfaction": 17
+   },
+   {
+    "id": "R1",
+    "price": 15,
+    "satisfaction": 14
+   },
+   {
+    "id": "R2",
+    "price": 11,
+    "satisfaction": 10
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "name": "산타의 재회 콘서트",
+  "category": "프리미엄 공연",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 25,
+    "satisfaction": 22
+   },
+   {
+    "id": "VIP2",
+    "price": 21,
+    "satisfaction": 19
+   },
+   {
+    "id": "R1",
+    "price": 17,
+    "satisfaction": 16
+   },
+   {
+    "id": "R2",
+    "price": 13,
+    "satisfaction": 12
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "name": "마지막 겨울의 선물",
+  "category": "프리미엄 공연",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 26,
+    "satisfaction": 22
+   },
+   {
+    "id": "VIP2",
+    "price": 22,
+    "satisfaction": 19
+   },
+   {
+    "id": "R1",
+    "price": 18,
+    "satisfaction": 16
+   },
+   {
+    "id": "R2",
+    "price": 14,
+    "satisfaction": 12
+   },
+   {
+    "id": "S1",
+    "price": 10,
+    "satisfaction": 9
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "name": "크리스마스 슈퍼페스타",
+  "category": "초대형 페스티벌",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 20,
+    "satisfaction": 15
+   },
+   {
+    "id": "VIP2",
+    "price": 18,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 15,
+    "satisfaction": 11
+   },
+   {
+    "id": "R2",
+    "price": 13,
+    "satisfaction": 9
+   },
+   {
+    "id": "S1",
+    "price": 10,
+    "satisfaction": 7
+   },
+   {
+    "id": "S2",
+    "price": 8,
+    "satisfaction": 6
+   },
+   {
+    "id": "스탠딩1",
+    "price": 6,
+    "satisfaction": 4
+   },
+   {
+    "id": "스탠딩2",
+    "price": 4,
+    "satisfaction": 3
+   },
+   {
+    "id": "스탠딩3",
+    "price": 2,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "name": "윈터 K팝 페스티벌",
+  "category": "초대형 페스티벌",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 19,
+    "satisfaction": 15
+   },
+   {
+    "id": "VIP2",
+    "price": 16,
+    "satisfaction": 13
+   },
+   {
+    "id": "R1",
+    "price": 14,
+    "satisfaction": 11
+   },
+   {
+    "id": "R2",
+    "price": 12,
+    "satisfaction": 9
+   },
+   {
+    "id": "S1",
+    "price": 9,
+    "satisfaction": 7
+   },
+   {
+    "id": "S2",
+    "price": 7,
+    "satisfaction": 5
+   },
+   {
+    "id": "스탠딩1",
+    "price": 5,
+    "satisfaction": 4
+   },
+   {
+    "id": "스탠딩2",
+    "price": 3,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "name": "서울 눈꽃 뮤직페스트",
+  "category": "초대형 페스티벌",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 21,
+    "satisfaction": 16
+   },
+   {
+    "id": "VIP2",
+    "price": 18,
+    "satisfaction": 14
+   },
+   {
+    "id": "R1",
+    "price": 15,
+    "satisfaction": 12
+   },
+   {
+    "id": "R2",
+    "price": 12,
+    "satisfaction": 10
+   },
+   {
+    "id": "S1",
+    "price": 10,
+    "satisfaction": 8
+   },
+   {
+    "id": "S2",
+    "price": 8,
+    "satisfaction": 6
+   },
+   {
+    "id": "스탠딩1",
+    "price": 6,
+    "satisfaction": 4
+   },
+   {
+    "id": "스탠딩2",
+    "price": 4,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "name": "산타 올스타 페스티벌",
+  "category": "초대형 페스티벌",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 22,
+    "satisfaction": 16
+   },
+   {
+    "id": "VIP2",
+    "price": 19,
+    "satisfaction": 14
+   },
+   {
+    "id": "R1",
+    "price": 16,
+    "satisfaction": 12
+   },
+   {
+    "id": "R2",
+    "price": 13,
+    "satisfaction": 10
+   },
+   {
+    "id": "S1",
+    "price": 10,
+    "satisfaction": 8
+   },
+   {
+    "id": "S2",
+    "price": 8,
+    "satisfaction": 6
+   },
+   {
+    "id": "A1",
+    "price": 6,
+    "satisfaction": 4
+   },
+   {
+    "id": "스탠딩",
+    "price": 3,
+    "satisfaction": 2
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "name": "해피 뉴이어 카운트다운",
+  "category": "초대형 페스티벌",
+  "excludeFor7to8": false,
+  "seats": [
+   {
+    "id": "VIP1",
+    "price": 23,
+    "satisfaction": 17
+   },
+   {
+    "id": "VIP2",
+    "price": 20,
+    "satisfaction": 15
+   },
+   {
+    "id": "R1",
+    "price": 17,
+    "satisfaction": 13
+   },
+   {
+    "id": "R2",
+    "price": 14,
+    "satisfaction": 11
+   },
+   {
+    "id": "S1",
+    "price": 11,
+    "satisfaction": 9
+   },
+   {
+    "id": "S2",
+    "price": 9,
+    "satisfaction": 7
+   },
+   {
+    "id": "A1",
+    "price": 7,
+    "satisfaction": 5
+   },
+   {
+    "id": "A2",
+    "price": 5,
+    "satisfaction": 3
+   },
+   {
+    "id": "스탠딩",
+    "price": 3,
+    "satisfaction": 2
+   }
+  ]
+ }
+]
